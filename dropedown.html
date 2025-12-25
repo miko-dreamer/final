@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drope down</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        body{
+            background-color: rgb(56, 4, 4);
+        }
+        ul{
+            list-style: none;
+            background-color: #22438c;
+            
+        }
+        ul li{
+            display: inline-block;
+            position: relative;
+        }
+        ul li a{
+            display: block;
+            padding: 10px 25px;
+            text-decoration: none;
+            color: #fff;
+            text-align: center;
+        }
+      
+
+
+
+        ul li a:hover{
+            background-color: #112c66;
+            
+            border-radius: 9px;
+            
+        }
+   /* ul li ul.Drope li{
+            display: block;
+        } */
+       ul li ul.Drope{
+        z-index:999 ;
+        width: 100%;
+        position: absolute;
+        display: none;
+       }
+       
+      ul li:hover ul.Drope{
+        display: inline-block;
+       }
+       .search{
+       color: white;
+        text-align: left;
+        float: right;
+        margin-right: 25px;
+        border-radius: 9px;
+        padding: 5px;
+        margin-top: 2px;
+        background-color: dodgerblue;
+        width: 30%;
+        flex-wrap: wrap;
+       }
+       h1{
+        color: white;
+        padding-left: 8px;
+        text-align: center;
+       }
+       p{
+        color: white;
+        padding: 6px;
+        text-align: center;
+       }
+       footer{
+        background-color: lightsalmon;
+        padding: 15px;
+        margin-top: 27%;
+        text-align: center;
+        color: #112c66;
+       }
+       .copy{
+        color: black;
+       }
+       
+    </style>
+</head>
+<body>
+    
+    <ul>
+        <li><a href="">Home</a></li>
+        <li>
+            <a href="">Languge▾</a>
+            <ul class="Drope">
+                <li><a href="">HTML</a></li>
+                <li><a href="">CSS</a></li>
+                <li><a href="">Java Scrit</a></li>
+                <li><a href="">Php</a></li>
+            </ul>
+        </li>
+        <li><a href="">Abut Us</a></li>
+        <li><a href="">Contact Us</a></li>
+    
+    <input type="text"placeholder="Type to Search"class="search">
+    </ul><br><br>
+   
+    <h1>hello</h1>
+    <p>hello wellcome to your website that</p>
+    <p>suports you to create any thing</p>
+
+
+    <footer>
+      <p class="copy">@copy</p>
+    </footer>
+</body>
+</html>
